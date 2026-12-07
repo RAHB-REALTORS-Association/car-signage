@@ -1,0 +1,11 @@
+.git
+node_modules
+dist
+.next
+.vinext
+.wrangler
+.env*
+**/*.3mf
+**/*.gcode
+**/*.pem
+.DS_Store
