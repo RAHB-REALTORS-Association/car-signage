@@ -5,7 +5,7 @@ RUN npm ci
 COPY . .
 RUN npm run build:static
 
-FROM nginxinc/nginx-unprivileged:stable-alpine
+FROM ghcr.io/nginx/nginx-unprivileged:1.30.8-alpine3.24
 COPY --from=build /app/dist/client/ /usr/share/nginx/html/
 EXPOSE 8080
 HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
