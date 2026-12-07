@@ -19,7 +19,7 @@ test("server-renders the sign builder", async () => {
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
   const html = await response.text();
   assert.match(html, /<title>CAR Signage<\/title>/i);
-  for (const name of ["Ada Vale", "Maximilian Stone", "Alexandria Everbrook-Wintermere"]) {
+  for (const name of ["Bill Duce", "Justin Hayes", "Nicholas Vassos"]) {
     assert.ok(html.includes(name));
   }
   assert.match(html, /Add names/);
