@@ -24,7 +24,7 @@ test("server-renders the sign builder", async () => {
   }
   assert.match(html, /Add names/);
   assert.match(html, /Generate 3MF/);
-  assert.match(html, /Local · nothing uploaded/);
+  assert.match(html, /Signs generated locally/);
   assert.doesNotMatch(html, /codex-preview|react-loading-skeleton/);
 });
 

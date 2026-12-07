@@ -178,6 +178,14 @@ textarea:focus { border-color: var(--blue-bright); box-shadow: 0 0 0 3px rgba(11
 }
 .sign-name { height: 50%; display: flex; align-items: end; justify-content: center; padding: 0 4% 4px; white-space: nowrap; overflow: hidden; font-size: clamp(16px, 3vw, 38px); font-weight: 700; letter-spacing: .01em; }
 .sign-rule { width: 86%; height: 2px; margin: 0 auto; flex: 0 0 auto; background: var(--blue); }
+.lan-print { margin: 0 clamp(24px, 4vw, 64px) 34px; padding: 24px; max-width: 660px; border: 1px solid var(--line); border-radius: 8px; background: var(--white); }
+.lan-print h2 { font-size: 1.25rem; margin-bottom: 8px; }
+.lan-print p { font-size: .9rem; margin: 10px 0; }
+.lan-print fieldset { min-width: 0; padding: 0; border: 0; }
+.lan-print label { font-size: .875rem; text-transform: none; letter-spacing: 0; color: var(--ink); }
+.lan-print input:not([type="checkbox"]) { display: block; width: 100%; margin: 4px 0 12px; border: 1px solid #bbb9b2; border-radius: 4px; padding: 8px; }
+.lan-print .print-confirm { margin: 16px 0; }
+.lan-print progress { width: 100%; }
 .split-preview { display: block; width: 100%; height: 100%; }
 .sign-tagline { height: 38%; display: flex; align-items: center; justify-content: center; font-size: clamp(7px, 1.15vw, 14px); font-weight: 500; letter-spacing: .025em; white-space: nowrap; }
 .axis { position: absolute; z-index: 2; color: #d4d9dc; font: 700 10px/1 ui-monospace, monospace; opacity: .7; }

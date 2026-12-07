@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { strToU8, zipSync } from "fflate";
+import LanPrint from "./lan-print";
 
 type Vec3 = [number, number, number];
 type Triangle = [number, number, number];
@@ -423,7 +424,7 @@ export default function Home() {
           <p className="eyebrow">Cornerstone workshop</p>
           <h1>CAR Signage</h1>
         </div>
-        <div className="status-pill"><span /> Local · nothing uploaded</div>
+        <div className="status-pill"><span /> Signs generated locally</div>
       </header>
 
       <section className="workspace">
@@ -487,7 +488,8 @@ export default function Home() {
         </div>
       </section>
 
-      <footer><span>Geometry generated on this Mac</span><span>Open the download in Bambu Studio, then slice all plates.</span></footer>
+      <LanPrint />
+      <footer><span>Geometry generated in your browser</span><span>Open generated sign projects in your slicer before printing.</span></footer>
     </main>
   );
 }
